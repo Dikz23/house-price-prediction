@@ -442,6 +442,11 @@ elif menu == "4. Komparasi 3 Paradigma ML":
 
     st.pyplot(fig_eval)
 
+    st.subheader("tabel ringkasan perforema model")
+    st.dataframe(df_hasil_eval, use_container_width=true)
+    st.subheader("visualisasi perbandingan akurasi (R2) &galat (RMSE)")
+
+
 # ==============================================================================
 # HALAMAN 5: SIMULATOR PREDIKSI HARGA REAL-TIME (DENGAN TAMPILAN BARU IDR & USD)
 # ==============================================================================
